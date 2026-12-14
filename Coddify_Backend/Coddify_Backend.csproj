@@ -6,6 +6,7 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <!-- Suppress NU1903 (known transitive vulnerability warning) to allow dev-time actions like migrations while upstream packages are updated -->
     <NoWarn>$(NoWarn);NU1903</NoWarn>
+    <UseAppHost>false</UseAppHost>
     <UserSecretsId>2f0d5f8a-be26-4600-96dc-774cd980942f</UserSecretsId>
   </PropertyGroup>
 
